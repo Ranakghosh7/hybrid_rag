@@ -1,6 +1,6 @@
 # HybridRAG — Evidence-Grounded Document Intelligence
 
-HybridRAG is a local-first research project for testing whether dense semantic retrieval combined with BM25 improves document evidence retrieval. It extracts PDF text page by page, stores local vectors and metadata, ranks using dense search, BM25, or Reciprocal Rank Fusion, and can send selected evidence to a locally running Ollama model.
+HybridRAG is a project I built to experiment with better ways of searching through research papers and PDFs. It extracts text page by page, stores everything locally, and lets me search using semantic similarity, BM25 keyword search, or a combination of both. It then uses the most relevant results as context for a locally running Ollama model to generate answers backed by document evidence.
 
 ## Features
 
