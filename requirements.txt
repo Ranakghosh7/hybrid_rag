@@ -1,0 +1,8 @@
+PyMuPDF==1.26.7
+sentence-transformers==5.2.0
+numpy==2.3.5
+rank-bm25==0.2.2
+requests==2.32.5
+streamlit==1.52.2
+pytest==9.0.2
+ruff==0.14.10
